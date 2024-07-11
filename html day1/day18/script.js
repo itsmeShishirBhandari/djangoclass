@@ -68,3 +68,4 @@ function g(name, ...other){
     console.log(other.toString());
 }
 g("hari", "manamaiju","nepal",'earth');
+
